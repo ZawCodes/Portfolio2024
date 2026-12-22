@@ -2,11 +2,13 @@ import React, { useEffect, useRef, useState } from "react";
 import { FiChevronDown } from "react-icons/fi";
 import resumeEn from "../../assets/resume.pdf";
 import resumeJa from "../../assets/resume-ja.pdf";
+import careerHistoryJa from "../../assets/career-history-ja.pdf";
 import "./index.scss";
 
 const OPTIONS = [
   { key: "en", label: "English", href: resumeEn },
-  { key: "ja", label: "日本語", href: resumeJa },
+  { key: "ja", label: "履歴書", href: resumeJa },
+  { key: "ja-career", label: "職務経歴書", href: careerHistoryJa },
 ];
 
 const ResumeMenu = ({ triggerClassName = "btn btn-secondary", children, onSelect }) => {

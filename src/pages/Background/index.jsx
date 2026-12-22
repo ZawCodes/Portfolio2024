@@ -212,13 +212,23 @@ const Index = () => {
   "The period strengthened my adaptability and clarified the environments where I create the most value.",
     },
     {
-      year: "2024-current",
+      year: "2024-2026",
       title: "Front-end Developer (Remote) — Amdon Group",
       description: [
   "I relocated to Bangkok and rejoined the Amdon Group as a remote front-end developer.",
       ],
       funFact:
-  "I'm currently studying Japanese and exploring future opportunities in Japan.",
+  "Alongside work, I studied Japanese and started exploring opportunities in Japan.",
+    },
+    {
+      year: "2026",
+      title: "Software Engineer (Contract, Remote) — Global Innovation Consulting",
+      description: [
+  "I joined Global Innovation Consulting, a Japan-based company, to work on a Budget Management System.",
+  "I wrote and reviewed basic and detailed design documents in Japanese, designed UI screens in Figma, and built features across the frontend and backend.",
+      ],
+      funFact:
+  "My first role on a Japanese team, with all design documents and reviews done in Japanese.",
     },
   ];
 

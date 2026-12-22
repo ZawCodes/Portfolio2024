@@ -54,11 +54,8 @@ const Index = () => {
 
         <motion.p className="bio" initial="hidden" animate="visible" variants={bioVariant}>
           I build web apps with React, Node.js and TypeScript, and integrate
-          AI agents into my workflow. 7 years of experience, currently at{" "}
-          <a href="https://www.amdon.com/" target="_blank" rel="noreferrer">
-            Amdon
-          </a>
-          .
+          AI agents into my workflow. 7 years of experience, working with
+          teams across Myanmar, Singapore and Japan.
         </motion.p>
 
         <motion.div
