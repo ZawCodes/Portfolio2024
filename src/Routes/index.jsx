@@ -4,6 +4,7 @@ import { BrowserRouter, Route, Routes, Navigate } from "react-router-dom";
 import Home from "pages/Home";
 import Header from "pages/Header";
 import Footer from "pages/Footer";
+import "footer-cat";
 
 // Lazy-loaded components
 const Background = lazy(() => import("pages/Background"));
@@ -46,6 +47,7 @@ const Index = () => {
               <Route path="contact" element={<Contact />} />
             </Routes>
           </div>
+          <footer-cat></footer-cat>
           <Footer />
         </div>
       </Suspense>
