@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@vitejs/plugin-legacy": "^5.3.2",
-    "footer-cat": "^0.1.0",
+    "footer-cat": "^0.2.0",
     "framer-motion": "^11.17.0",
     "gsap": "^3.12.5",
     "react": "^18.2.0",
